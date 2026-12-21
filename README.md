@@ -803,3 +803,9 @@ LibreOffice source files should follow [`TEMPLATE.SOURCECODE.HEADER`](TEMPLATE.S
 LibreOffice is backed by The Document Foundation. LibreOffice and The Document
 Foundation names and marks belong to their respective owners. Project-specific
 documentation and site work must not erase upstream authorship or licensing.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
